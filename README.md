@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Marwa Youssef 👋
 
-<!--
-**marwa678-rg/marwa678-rg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Full-Stack Developer | React & TypeScript
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate passionate about building web applications and learning modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into practical applications and continuously improving my frontend and backend development skills.
+
+### 🛠️ Technical Skills
+
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Redux Toolkit, React Router, Bootstrap, SCSS
+- **Backend:** Node.js, Express.js, NestJS, REST APIs
+- **Database:** MongoDB, Mongoose, TypeORM
+- **Tools:** Git, GitHub, VS Code, Postman
+
+### 🚀 Featured Projects
+
+- **TeamFlow:** Full-Stack Project Management Platform — In Progress
+- **Social Media Platform:** React, Node.js, Express.js, MongoDB
+- **Student Management System:** NestJS, TypeScript, TypeORM
+- **Personal Portfolio:** React, Vite, Bootstrap
+
+### 🌱 Currently Learning
+
+- Advanced React and TypeScript
+- Frontend Architecture and Performance Optimization
+- Software Testing
+### 📫 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/marwa-y678/)
+- Portfolio: [My Portfolio](https://marwa-portfolio-one.vercel.app/)
+
+
+
