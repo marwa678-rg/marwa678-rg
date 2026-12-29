@@ -15,8 +15,7 @@ I enjoy turning ideas into practical applications and continuously improving my 
 
 ### 🚀 Featured Projects
 
-
- - **E-Commerce : Full-Stack Project
+- **E-Commerce Platform:** React, Redux Toolkit, Node.js, Express.js, MongoDB
 - **Social Media Platform:** React, Node.js, Express.js, MongoDB
 - **Student Management System:** NestJS, TypeScript, TypeORM
 - **Personal Portfolio:** React, Vite, Bootstrap
