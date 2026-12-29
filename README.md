@@ -1,6 +1,6 @@
 # Hi, I'm Marwa Youssef 👋
 
-### Junior Full-Stack Developer | React & TypeScript
+### Junior Full-Stack Developer | React & Node.js
 
 I'm a Computer Science graduate passionate about building web applications and learning modern technologies.
 
