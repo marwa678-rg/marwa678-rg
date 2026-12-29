@@ -15,10 +15,12 @@ I enjoy turning ideas into practical applications and continuously improving my 
 
 ### 🚀 Featured Projects
 
-- **TeamFlow:** Full-Stack Project Management Platform — In Progress
+
+ - ** E-Commerce : Full-Stack Project
 - **Social Media Platform:** React, Node.js, Express.js, MongoDB
 - **Student Management System:** NestJS, TypeScript, TypeORM
 - **Personal Portfolio:** React, Vite, Bootstrap
+- **TeamFlow:** Full-Stack Project Management Platform — In Progress
 
 ### 🌱 Currently Learning
 
