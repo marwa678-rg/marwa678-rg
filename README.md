@@ -10,7 +10,7 @@ I enjoy turning ideas into practical applications and continuously improving my 
 
 - **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Redux Toolkit, React Router, Bootstrap, SCSS
 - **Backend:** Node.js, Express.js, NestJS, REST APIs
-- **Database:** MongoDB, Mongoose, TypeORM
+- **Database:** MongoDB (Mongoose), MySQL (TypeORM)
 - **Tools:** Git, GitHub, VS Code, Postman
 ### 🚀 Featured Projects
 
