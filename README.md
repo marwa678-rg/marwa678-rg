@@ -12,14 +12,13 @@ I enjoy turning ideas into practical applications and continuously improving my 
 - **Backend:** Node.js, Express.js, NestJS, REST APIs
 - **Database:** MongoDB, Mongoose, TypeORM
 - **Tools:** Git, GitHub, VS Code, Postman
-
 ### 🚀 Featured Projects
 
-- **E-Commerce Platform:** React, Redux Toolkit, Node.js, Express.js, MongoDB
-- **Social Media Platform:** React, Node.js, Express.js, MongoDB
-- **Student Management System:** NestJS, TypeScript, TypeORM
-- **Personal Portfolio:** React, Vite, Bootstrap
-- **TeamFlow:** Full-Stack Project Management Platform — In Progress
+- **E-Commerce Platform:** React, Redux Toolkit, Node.js, Express.js, MongoDB ([Frontend](https://github.com/marwa678-rg/E-Commerce-FE) | [Backend](https://github.com/marwa678-rg/full-stack-E-commerce-BE))
+- **Social Media Platform:** React, Redux Toolkit, Node.js, Express.js, MongoDB ([Frontend](https://github.com/marwa678-rg/Full-Stack-Social-Media--FE) | [Backend](https://github.com/marwa678-rg/Full-Stack-Social-Media--BE))
+- **Student Management System:** NestJS, TypeScript, TypeORM, MySQL ([GitHub](https://github.com/marwa678-rg/Student-Management--System))
+- **Personal Portfolio:** React, Vite, Bootstrap ([Live](https://marwa-portfolio-one.vercel.app/))
+- **TeamFlow:** Full-Stack Project Management Platform (In Progress)
 
 ### 🌱 Currently Learning
 
